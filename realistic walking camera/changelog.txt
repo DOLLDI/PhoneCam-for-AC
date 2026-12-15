@@ -1,0 +1,66 @@
+================================================================================
+ REALISTIC WALKING CAMERA - CHANGELOG
+================================================================================
+
+VERSION 2.0.0 
+================================================================================
+
+MAJOR CHANGES:
+  - Automatic asset delivery: models and animations download on first launch
+  - Improved reliability and performance
+  - Enhanced security and license system
+
+BUG FIXES:
+  - Fixed E key toggle stability (entering/exiting car)
+  - Fixed third-person FOV: always 76 degrees
+  - Fixed CJ running animation not activating
+  - Fixed DOF crash and intensity slider
+
+NEW FEATURES:
+  - CJ (Carl Johnson) character model with GTA:SA style animations
+  - Third-person camera mode (press T) with automatic FOV 76
+  - Surface detection (grass, gravel, sand, ice, etc.) via CSP Ilja API
+  - Car collision system (pushes player away when car approaches)
+  - Car highlight on tracked vehicle
+  - Customizable DOF keybinds (L, M, ;, arrows)
+  - Separate Blur/DOF settings tab
+
+MULTIPLAYER:
+  - Walking stickman visible to all players on the same server
+  - Requires all players to have the same version
+  - Position sync with velocity extrapolation for smooth movement
+  - See STICKMAN_SERVER_GUIDE.txt for server setup instructions
+
+REQUIREMENTS:
+  - Assetto Corsa with CSP (Custom Shaders Patch) installed
+  - Content Manager recommended
+  - Steam must be running
+  - Internet connection for first launch
+
+================================================================================
+
+VERSION 1.7.0 (CSP Ilja Update)
+================================================================================
+
+  - Surface detection via surfaces.raycastDetailed()
+  - Car collision with physics.Collider.Track + ac.areShapesColliding
+  - Car highlight via ac.highlightCar
+  - Separate Blur/DOF tab in UI
+  - DOF keybinds (L=toggle, M=auto/manual, ;=lock, arrows=distance)
+  - Fixed CJ run animation threshold
+  - Fixed DOF crash and intensity slider
+
+VERSION 1.6.2
+================================================================================
+
+  - Multiplayer walking sync (OnlineEvent)
+  - Advanced stickman animation
+  - Third-person camera mode
+  - Improved camera effects (Perlin noise sway)
+  - Gimbal stabilization
+  - Flashlight system
+  - Race referee system
+
+================================================================================
+ For support, contact russozl
+================================================================================
